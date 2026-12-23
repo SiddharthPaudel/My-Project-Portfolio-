@@ -14,7 +14,7 @@ const About = () => {
     {
       company: "Khudkila Pvt. Ltd.",
       logo: "/khudkila2.jpg",
-      role: "Full Stack Developer Intern",
+      role: "Full Stack Developer ",
       date: "Feb 2026 — May 2026",
     }
   ];
