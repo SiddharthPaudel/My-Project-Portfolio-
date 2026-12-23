@@ -1,0 +1,111 @@
+{
+  "_index-DvYr8zJy.js": {
+    "file": "assets/index-DvYr8zJy.js",
+    "name": "index",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-DPkbKzo_.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/components/Hero.jsx",
+      "src/components/Expertise.jsx",
+      "src/components/About.jsx",
+      "src/components/Projects.jsx",
+      "src/components/Contact.jsx",
+      "src/components/SectionLoader.jsx"
+    ],
+    "css": [
+      "assets/index-wOXc40HL.css"
+    ]
+  },
+  "src/components/About.jsx": {
+    "file": "assets/About-BdIdVDSy.js",
+    "name": "About",
+    "src": "src/components/About.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_index-DvYr8zJy.js"
+    ]
+  },
+  "src/components/Contact.jsx": {
+    "file": "assets/Contact-CwfgcLoc.js",
+    "name": "Contact",
+    "src": "src/components/Contact.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_index-DvYr8zJy.js"
+    ]
+  },
+  "src/components/Expertise.jsx": {
+    "file": "assets/Expertise-D76rcpg4.js",
+    "name": "Expertise",
+    "src": "src/components/Expertise.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/components/Hero.jsx": {
+    "file": "assets/Hero-B5AMaHAd.js",
+    "name": "Hero",
+    "src": "src/components/Hero.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_index-DvYr8zJy.js"
+    ]
+  },
+  "src/components/Projects.jsx": {
+    "file": "assets/Projects-DQt2nCQd.js",
+    "name": "Projects",
+    "src": "src/components/Projects.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_index-DvYr8zJy.js"
+    ],
+    "assets": [
+      "assets/tomo-Dt8NODMN.png",
+      "assets/Consultancy-IOGZRMMU.png",
+      "assets/business-zhr9beKZ.png",
+      "assets/gamify-DdAYwx-3.png",
+      "assets/quickStay-DnbnTunJ.png"
+    ]
+  },
+  "src/components/SectionLoader.jsx": {
+    "file": "assets/SectionLoader-SI_KvsGm.js",
+    "name": "SectionLoader",
+    "src": "src/components/SectionLoader.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/images/Consultancy.png": {
+    "file": "assets/Consultancy-IOGZRMMU.png",
+    "src": "src/images/Consultancy.png"
+  },
+  "src/images/business.png": {
+    "file": "assets/business-zhr9beKZ.png",
+    "src": "src/images/business.png"
+  },
+  "src/images/gamify.png": {
+    "file": "assets/gamify-DdAYwx-3.png",
+    "src": "src/images/gamify.png"
+  },
+  "src/images/quickStay.png": {
+    "file": "assets/quickStay-DnbnTunJ.png",
+    "src": "src/images/quickStay.png"
+  },
+  "src/images/tomo.png": {
+    "file": "assets/tomo-Dt8NODMN.png",
+    "src": "src/images/tomo.png"
+  }
+}
